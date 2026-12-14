@@ -8,7 +8,7 @@ def main():
     output_dir = Path("/output")
     output_dir.mkdir(parents=True, exist_ok=True)
     
-    entry = "$48,210 Fri Dec 18: Year-end balance sheet constraints pull prime broker BTC repo liquidity forcing basis unwind spot selling."
+    entry = "$48,340 Fri Dec 18: Prime brokers cut basis trade financing ahead of Dec 31 reporting, forcing traders to sell spot Bitcoin held against short futures."
     
     output_file = output_dir / "entry.txt"
     output_file.write_text(entry + "\n", encoding="utf-8")

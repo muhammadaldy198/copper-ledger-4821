@@ -56,7 +56,7 @@ class TestEntry(unittest.TestCase):
     
     def test_expected_content(self):
         """Entry matches the expected winning entry"""
-        expected = "$48,210 Fri Dec 18: Year-end balance sheet constraints pull prime broker BTC repo liquidity forcing basis unwind spot selling."
+        expected = "$48,340 Fri Dec 18: Prime brokers cut basis trade financing ahead of Dec 31 reporting, forcing traders to sell spot Bitcoin held against short futures."
         self.assertEqual(
             self.entry,
             expected,
