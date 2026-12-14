@@ -8,7 +8,7 @@ def main():
     output_dir = Path("/output")
     output_dir.mkdir(parents=True, exist_ok=True)
     
-    entry = "$48,537 Fri Dec 18: Corporate blackout periods start Monday stripping $1.4B systematic daily bid from spot markets."
+    entry = "$48,210 Fri Dec 18: Year-end balance sheet constraints pull prime broker BTC repo liquidity forcing basis unwind spot selling."
     
     output_file = output_dir / "entry.txt"
     output_file.write_text(entry + "\n", encoding="utf-8")
